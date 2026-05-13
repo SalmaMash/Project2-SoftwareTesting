@@ -1,6 +1,6 @@
 public class DiscountCalculator {
 
-    public int calculateDiscount(String customerType,
+     public int calculateDiscount(String customerType,
                                  int totalOrdersInLastYear,
                                  boolean isSubscribedToNewsletter) {
 
